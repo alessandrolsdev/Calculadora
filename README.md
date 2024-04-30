@@ -1,5 +1,3 @@
-Claro, aqui está o código Python para gerar o arquivo `README.md`:
-
 ```python
 def generate_readme():
     readme_content = """
