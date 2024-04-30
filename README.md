@@ -1,6 +1,5 @@
-```python
-def generate_readme():
-    readme_content = """
+---
+
 # Calculadora Simples em Python
 
 Este é um programa em Python que implementa uma calculadora simples capaz de realizar operações básicas como soma, subtração, multiplicação e divisão.
@@ -46,10 +45,5 @@ Resultado: 8.0
 - Se tentar dividir por zero, a calculadora irá retornar uma mensagem de erro.
 
 Espero que este guia seja útil para você utilizar esta calculadora simples em Python!
-"""
-    with open("README.md", "w") as readme_file:
-        readme_file.write(readme_content)
 
-# Chamada da função para gerar o README.md
-generate_readme()
-```
+---
