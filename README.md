@@ -1,49 +1,40 @@
----
+# Calculadora em Python
 
-# Calculadora Simples em Python
+Calculadora de terminal com menu interativo, feita só com Python, sem dependências.
 
-Este é um programa em Python que implementa uma calculadora simples capaz de realizar operações básicas como soma, subtração, multiplicação e divisão.
+## Operações
 
-## Funcionalidades
+| Opção | Operação |
+|---|---|
+| 1 | Soma |
+| 2 | Subtração |
+| 3 | Multiplicação |
+| 4 | Divisão |
+| 5 | Exponenciação |
+| 6 | Raiz quadrada |
+| 7 | Sair |
 
-A calculadora oferece as seguintes operações:
+Divisão por zero e raiz de número negativo mostram uma mensagem de erro, e o menu continua. Digitar algo que não seja número encerra o programa com erro.
 
-1. **Soma**: Adiciona dois números.
-2. **Subtração**: Subtrai um número do outro.
-3. **Multiplicação**: Multiplica dois números.
-4. **Divisão**: Divide um número pelo outro.
+## Como rodar
 
-## Requisitos
+Requer [Python 3](https://www.python.org/downloads/).
 
-Para executar este programa, é necessário ter Python instalado na sua máquina. Você pode baixar Python [aqui](https://www.python.org/downloads/).
-
-## Como Usar
-
-1. Faça o download ou clone este repositório para o seu computador.
-2. Abra um terminal ou prompt de comando.
-3. Navegue até o diretório onde o arquivo `calculator.py` está localizado.
-4. Execute o arquivo `calculator.py` digitando `python calculator.py` no terminal.
-5. Siga as instruções no terminal para selecionar a operação desejada e inserir os números.
-
-## Exemplo de Uso
-
+```bash
+git clone https://github.com/alessandrolsdev/Calculadora.git
+cd Calculadora
+python calculadora.py
 ```
-Selecione a operação desejada:
-1. Soma
-2. Subtração
-3. Multiplicação
-4. Divisão
-Digite a sua escolha (1/2/3/4): 1
+
+## Exemplo
+
+```text
+Digite o número da operação desejada: 1
 Digite o primeiro número: 5
 Digite o segundo número: 3
 Resultado: 8.0
 ```
 
-## Observações
+## Licença
 
-- Certifique-se de fornecer números válidos ao utilizar a calculadora.
-- Se tentar dividir por zero, a calculadora irá retornar uma mensagem de erro.
-
-Espero que este guia seja útil para você utilizar esta calculadora simples em Python!
-
----
+Consulte o arquivo [LICENSE](LICENSE).
